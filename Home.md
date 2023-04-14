@@ -1,7 +1,7 @@
 Welcome to the jnetpcap-pro wiki!
 
 ## About *Protocol Packs*
-Due to the large number of network protocols available and modeled by Sly Techs network libraries, various groups of related protocols have been broken up in to different modules called *Protocol Packs*. The base module, the [**core-protocols**][core-protocols] provides both protocol related runtime support as well as the *Core Protocol Pack* consisting of numerous commonly found protocols in any network such as Address Resolution Protocol, Spanning Tree Protocol, Internet group Menagement Protocols, ETHERNET/IP/TCP/UDP and so on.
+Due to the large number of network protocols available and modeled by Sly Techs network libraries, various groups of related protocols have been broken up in to different modules called *Protocol Packs*. The base module, the [**core-protocols**][core-protocols] provides both protocol related runtime support as well as the *Core Protocol Pack* consisting of numerous commonly found protocols in any network such as Address Resolution Protocol, Spanning Tree Protocol, Internet group Menagement Protocol, ETHERNET/IP/TCP/UDP and so on.
 
 A small protocol pack API found in package `com.slytechs.protocol.pack`, has been added to [**core-protocols**][core-protocols] module for management of all protocol packs. This API allows detection and loading of other protocol packs at runtime during initializtion.
 
