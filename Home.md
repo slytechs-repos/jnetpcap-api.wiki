@@ -21,12 +21,12 @@ Pack [name="database"       ( 6/0x180), <pack not loaded>]
 Pack [name="microsoft"      ( 7/0x1C0), <pack not loaded>]
 Pack [name="authentication" ( 8/0x200), <pack not loaded>]
 ```
-This output shows that the "core" pack is load with a bunch of protocol definitions and that the "web" pack is detected, meaning found on the JDK's module path but wasn't loaded. Packs can be easily loaded with `Pack.loadAllDetectedPacks()`. If added the output look immediately differently:
+This output shows that the "core" pack is loaded with a bunch of protocol definitions and that the "web" pack is detected on VM's module path but wasn't loaded. Packs can be loaded with `Pack.loadAllDetectedPacks()`. If executed, the previously generated output look immediately differently:
 ```
 ...
 Pack [name="web"            ( 3/0x0C0), loaded= 3 definitions]
 ...
 ```
-> **Note:** "web" pack is currently under development and only 3 protocol definitions were realed in early stages, but a lot more coming.
+> **Note:** "web" pack is currently under development and only 3 protocol definitions were released at this time, but a lot more are coming.
 
 [core-protocols]: <https://github.com/slytechs-repos/core-protocols>
