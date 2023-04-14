@@ -36,6 +36,6 @@ Protocol packs serve several vital services.
 
 First, individual packs provide the protocol definitions, of which, the most important components are the protocol headers (ie. protocol classes that extends `Header` class).
 
-Secondly, packs export protocol dissectors so that when packets are received, they can be dissected into its individual header components. New protocol dissectors are loaded and attached to extend functionality of the main dissectors. 
+Secondly, packs export protocol dissectors so that when packets are received, they can be dissected into its individual header components. New protocol dissectors are loaded from packs to extend functionality of the main dissectors. 
 
 Thirdly, numerous protocol specific services are also part of protocol packs such as IP fragmentation reassembly for IP protocols, TCP/SCTP/UDP stream reassembly for others, various CODECs for video and audio, and thousands of constants and even full IANA tables which can be used to lookup values.
