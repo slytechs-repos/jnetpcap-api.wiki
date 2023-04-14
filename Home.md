@@ -26,10 +26,8 @@ This output shows that the "core" pack is loaded with a bunch of protocol defini
 Pack [name="core"           ( 0/0x000), loaded=71 definitions]
 Pack [name="options"        ( 1/0x040), loaded=46 definitions]
 Pack [name="media"          ( 2/0x080), <pack not loaded>]
-Pack [name="web"            ( 3/0x0C0), loaded= 3 definitions]
+Pack [name="web"            ( 3/0x0C0), loaded= 13 definitions]
 Pack [name="telco"          ( 4/0x100), <pack not loaded>]
 ...
 ```
-> **Note:** "web" pack is currently under development and only 3 protocol definitions were released at this time, but a lot more are coming.
-
 [core-protocols]: <https://github.com/slytechs-repos/core-protocols>
